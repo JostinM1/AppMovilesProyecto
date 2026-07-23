@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "468156747904",
+    "project_id": "examen-baterias",
+    "storage_bucket": "examen-baterias.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:468156747904:android:7fa726efe3122169f39665",
+        "android_client_info": {
+          "package_name": "com.example.inventario_baterias"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCyGAwIXJmOUoIn-JluTFCxpGdnLC_-WnI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
